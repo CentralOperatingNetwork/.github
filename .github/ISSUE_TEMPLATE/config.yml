@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue
+    url: https://github.com/CentralOperatingNetwork/.github/blob/main/SECURITY.md
+    about: Report vulnerabilities privately, never in a public issue.
+  - name: Product or account question
+    url: https://www.centralonet.com/company
+    about: Questions about CON products and accounts go to the team, not to GitHub.
